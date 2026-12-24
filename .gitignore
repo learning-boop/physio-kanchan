@@ -1,0 +1,9 @@
+# Earlier design versions, kept locally only
+index-v1-warm.html
+index-v2-flexora.html
+physio-kanchan-website.html
+
+# Local tooling
+.claude/
+.vercel/
+.env*
