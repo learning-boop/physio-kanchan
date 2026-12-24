@@ -146,7 +146,7 @@ export function Hero() {
             style={{ backgroundColor: first.tone }}
           >
             {/* Scenes. On small screens the photo sits below the words and fades into the wall colour. */}
-            <div data-drift="room" data-photo className="relative z-0 order-2 min-h-[285px] flex-1 sm:min-h-[420px] reel:-mt-8 reel:min-h-0 stage:absolute stage:inset-0 stage:-inset-x-2">
+            <div data-drift="room" data-photo className="relative z-0 order-2 min-h-[285px] flex-1 sm:min-h-[420px] reel:mt-1.5 reel:min-h-0 stage:absolute stage:inset-0 stage:-inset-x-2">
               <div data-scene className="hero-photo absolute inset-0 [mask-image:linear-gradient(transparent,#000_24%)] stage:[mask-image:none]">
                 <SceneLayers scene={first} first />
               </div>
@@ -175,15 +175,15 @@ export function Hero() {
             </svg>
 
             {/* Words */}
-            <div data-drift="type" className="relative z-10 order-1 px-6 pt-7 reel:max-sm:pt-5 sm:px-10 sm:pt-10 stage:px-[4.2vw] stage:pb-[max(9.5svh,84px)] stage:pt-0">
+            <div data-drift="type" className="relative z-10 order-1 px-6 pt-7 reel:max-sm:pt-4 sm:px-10 sm:pt-10 stage:px-[4.2vw] stage:pb-[max(9.5svh,84px)] stage:pt-0">
               <div className="grid items-start stage:items-end">
                 <div data-message className="[grid-area:1/1]">
-                  <p data-fade className="enter mb-3 text-[0.75rem] font-semibold tracking-[0.07em] text-teal sm:text-sm sm:tracking-[0.13em] stage:mb-5">PERSONALISED PHYSIOTHERAPY CARE</p>
+                  <p data-fade className="enter mb-3 text-[0.75rem] reel:max-sm:mb-2 font-semibold tracking-[0.07em] text-teal sm:text-sm sm:tracking-[0.13em] stage:mb-5">PERSONALISED PHYSIOTHERAPY CARE</p>
                   <h1 data-headline className="enter text-[clamp(2.3rem,10.6vw,4.4rem)] leading-[1.03] tracking-[-0.018em] stage:text-[clamp(3rem,min(5.7vw,10.5svh),6.6rem)]">
                     {/* Fixed line breaks, so a late font can never re-wrap the headline */}
                     <span className="whitespace-nowrap">Life Is <br className="sm:hidden" />Meant to Be <br />Lived in Motion.</span>
                   </h1>
-                  <p data-fade className="enter mt-4 max-w-[31em] text-[1.0625rem] leading-normal reel:max-sm:mt-3 reel:max-sm:text-base reel:max-sm:leading-[1.4] stage:mt-6 stage:max-w-[27em] stage:text-[clamp(1.1rem,1.35vw,1.35rem)]">
+                  <p data-fade className="enter mt-4 max-w-[31em] text-[1.0625rem] leading-normal reel:max-sm:mt-2.5 reel:max-sm:text-base reel:max-sm:leading-[1.4] stage:mt-6 stage:max-w-[27em] stage:text-[clamp(1.1rem,1.35vw,1.35rem)]">
                     Helping you manage pain, restore movement and get back to doing what you love through personalised physiotherapy care.
                   </p>
                 </div>
@@ -194,7 +194,7 @@ export function Hero() {
                   </div>
                 ))}
               </div>
-              <div className="mt-6 flex flex-wrap items-center gap-3 reel:max-sm:mt-4 stage:mt-9">
+              <div className="mt-6 flex flex-wrap items-center gap-3 reel:max-sm:mt-3 stage:mt-9">
                 <div data-fade className="enter"><ButtonLink href={bookingHref} arrow magnetic>Book an Appointment</ButtonLink></div>
                 <div data-fade className="enter max-sm:hidden"><ButtonLink href="/#services" look="plain" magnetic>Explore Our Treatments</ButtonLink></div>
               </div>
