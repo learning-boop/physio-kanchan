@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Arrow } from "@/components/ui/ButtonLink";
 import { conditions } from "@/lib/conditions";
+import { trust } from "@/lib/site";
 
 export function Conditions() {
   return (
@@ -12,6 +13,9 @@ export function Conditions() {
         <path d="M0 84C210 10 400 0 640 46S1080 116 1400 26" className="stroke-mint-deep" strokeWidth="3" vectorEffect="non-scaling-stroke" />
       </svg>
       <div className="mx-auto max-w-[1448px] px-gut">
+        <ul className="mb-14 hidden justify-between gap-x-4 text-[0.9375rem] font-semibold leading-tight reel:flex sm:justify-start sm:gap-x-10 sm:text-base">
+          {trust.map((point) => <li key={point}>{point}</li>)}
+        </ul>
         <h2 className="title max-w-[17em]">What Pain or Movement Problem Can We Help You With?</h2>
         <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:mt-14 lg:grid-cols-6 lg:gap-5">
           {conditions.map((c, i) => (

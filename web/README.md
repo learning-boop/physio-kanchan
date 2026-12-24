@@ -17,7 +17,7 @@ npm run build    # production build
 | Condition cards and their pages | `lib/conditions.ts` |
 | Hero layout and scroll story | `components/hero/Hero.tsx` |
 | The photo layers of one scene | `components/hero/SceneLayers.tsx` |
-| Hero scenes on phones and tablets | `components/hero/JourneyCards.tsx` |
+| Hero scenes as cards, where the story does not play | `components/hero/JourneyCards.tsx` |
 | Colours, fonts, buttons, breakpoints | `app/globals.css` |
 
 Empty clinic details are not shown. Bookings go to WhatsApp when `phone` is set, or to email when only `email` is set. Until then the form says that nothing was sent.
@@ -44,9 +44,9 @@ To use video, put a muted, looping `<video>` with a `poster` in place of the pla
 
 ## Motion
 
-- The scroll story runs on wide, landscape screens. Smaller screens get the same three scenes as cards, with no scroll locking.
+- The scroll story runs on desktops and on upright phones and tablets. Short phones and phones held sideways get the three scenes as cards. Scrolling is never locked.
 - With "reduce motion" switched on, or without JavaScript, everything is shown as still content.
-- The breakpoint is defined twice and must match: the `stage` and `cinema` variants in `app/globals.css`, and `CINEMA` in `lib/gsap.ts`.
+- The breakpoint is defined twice and must match: the `stage`, `reel` and `cinema` variants in `app/globals.css`, and `STAGE` and `REEL` in `lib/gsap.ts`.
 
 ## Before launch
 

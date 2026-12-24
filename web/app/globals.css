@@ -1,9 +1,20 @@
 @import "tailwindcss";
 
-/* "stage": wide, landscape screens. "cinema": the same, when motion is welcome and JavaScript is running. */
+/*
+ * stage:  wide, landscape screens. Words sit beside the photo.
+ * reel:   upright phones and tablets that play the scroll story. Words sit above the photo.
+ * cinema: every screen that plays the scroll story. Needs JavaScript and motion switched on.
+ * Very short phones and phones held sideways get the scenes as cards instead. The test uses the
+ * device height because the window height changes when a phone hides its address bar.
+ */
 @custom-variant stage (@media (min-width: 1000px) and (min-aspect-ratio: 5/4));
+@custom-variant reel {
+  @media (max-aspect-ratio: 1/1) and (min-device-height: 740px) and (prefers-reduced-motion: no-preference) {
+    .js & { @slot; }
+  }
+}
 @custom-variant cinema {
-  @media (min-width: 1000px) and (min-aspect-ratio: 5/4) and (prefers-reduced-motion: no-preference) {
+  @media (min-width: 1000px) and (min-aspect-ratio: 5/4) and (prefers-reduced-motion: no-preference), (max-aspect-ratio: 1/1) and (min-device-height: 740px) and (prefers-reduced-motion: no-preference) {
     .js & { @slot; }
   }
 }

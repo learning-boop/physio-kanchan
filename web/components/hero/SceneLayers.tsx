@@ -6,7 +6,7 @@ import type { Scene } from "@/lib/site";
  * Moving them at different speeds is what gives the scene its depth.
  */
 export function SceneLayers({ scene, first = false }: { scene: Scene; first?: boolean }) {
-  const photo = "object-cover object-[82%_40%] stage:object-[100%_18%]";
+  const photo = "object-cover object-[90%_30%] stage:object-[100%_18%]";
   const load = first ? ({ preload: true, fetchPriority: "high" } as const) : ({ loading: "lazy" } as const);
   return (
     <>
